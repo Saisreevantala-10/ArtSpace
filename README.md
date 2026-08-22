@@ -48,6 +48,27 @@ ArtSpace/
 ├── style.css
 ├── script.js
 └── README.md
+## Screenshots
+
+### Desktop – Home Page
+
+![Desktop Home Page](Screenshots/Desktop-Home.page.jpeg)
+
+### Mobile – Home Page
+
+![Mobile Home Page](Screenshots/Mobile-Home.page.jpeg)
+
+### Desktop – Gallery Page
+
+![Desktop Gallery Page](Screenshots/Desktop-Gallery.page.jpeg)
+
+### Mobile – Gallery Page
+
+![Mobile Gallery Page](Screenshots/Mobile-Gallery.page.jpeg)
+
+### About Page
+
+![About Page](Screenshots/About.page.jpeg)
 
 ## How to Run
 
