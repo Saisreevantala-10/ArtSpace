@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ArtSpace — a welcoming digital gallery where artists can share, discover and sell original artwork.">
+  <title>ArtSpace — Art Speaks Through Colour</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">
+    <span>✦</span> Every artist deserves a place to be seen. <span>Share your art. Tell your story.</span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="ArtSpace home">
+      <span>Art</span><b>Space</b>
+    </a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#artists">Artists</a>
+      <a href="#about">About</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeBtn" title="Toggle light/dark mode">☾</button>
+      <button class="outline-btn" id="loginBtn">Login</button>
+      <button class="icon-btn count-btn" id="savedBtn" title="Saved artworks">♡<em id="savedCount">0</em></button>
+      <button class="icon-btn count-btn" id="cartBtn" title="Shopping cart">🛒<em id="cartCount">0</em></button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A GALLERY FOR EVERY VOICE</p>
+        <h1>Humans can speak with their mouths,<br><span>but art can speak in colours.</span></h1>
+        <p class="hero-text">Discover original artworks, meet the people behind them, and give talented artists a place to be seen — even when the outside world doesn't make room for them.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#gallery">Explore the gallery →</a>
+          <button class="ghost-btn" id="submitHeroBtn">Share your artwork +</button>
+        </div>
+        <div class="mini-stats">
+          <div><strong id="artCount">10</strong><span>Original pieces</span></div>
+          <div><strong>Open</strong><span>For every artist</span></div>
+          <div><strong id="visitorCount">1</strong><span>Visitors today*</span></div>
+        </div>
+        <small class="demo-note">*Demo visitor counter for this front-end project.</small>
+      </div>
+
+      <div class="hero-art">
+        <div class="hero-frame">
+          <img src="assets/ganesha-divine.jpg" alt="Hand-painted Ganesha artwork">
+          <div class="hero-badge">FEATURED<br><b>ShivaParvathi</b></div>
+          <button class="heart-float" data-id="ganesha-divine" title="Save artwork">♡</button>
+        </div>
+        <div class="hero-side-note">
+          <span>01</span>
+          <p>Faith, colour & detail — an artwork made to be noticed.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="mission-strip">
+      <div><span>01</span><b>Discover</b><small>Find art beyond the usual feeds.</small></div>
+      <div><span>02</span><b>Support</b><small>Save, buy and celebrate creators.</small></div>
+      <div><span>03</span><b>Share</b><small>Give your work a public space.</small></div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE COLLECTION</p>
+          <h2>Artworks worth <i>discovering.</i></h2>
+          <p>Different styles, different stories — one place to explore them all.</p>
+        </div>
+        <a class="text-link" href="#gallery">View all ↓</a>
+      </div>
+
+      <div class="gallery-tools">
+        <label class="search-box">⌕<input id="searchInput" type="search" placeholder="Search artwork, artist or category..."></label>
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="devotional">Devotional</button>
+          <button class="filter" data-filter="portrait">Portrait</button>
+          <button class="filter" data-filter="nature">Nature</button>
+          <button class="filter" data-filter="traditional">Traditional</button>
+          <button class="filter" data-filter="creative">Creative</button>
+        </div>
+      </div>
+
+      <div class="art-grid" id="artGrid">
+        <article class="art-card featured-card" data-category="devotional traditional" data-search="Ganesha Divine devotional traditional ganesha">
+          <div class="art-image"><img src="assets/ganesha-divine.jpg" alt="Ganesha Divine painting" loading="lazy">
+            <div class="card-actions"><button class="heart" data-id="ganesha-divine">♡</button><button class="add-cart" data-id="ganesha-divine">🛒</button></div>
+            <span class="tag">FEATURED</span>
+          </div>
+          <div class="card-body"><p>DEVOTIONAL • TRADITIONAL</p><h3>ShivaParvathi</h3><div class="card-bottom"><span>Detailed hand-painted devotional artwork.</span><b>₹2,200</b></div></div>
+        </article>
+
+        <article class="art-card" data-category="creative traditional" data-search="Intricate Story Art storytelling pen ink creative traditional">
+          <div class="art-image"><img src="assets/intricate-story-art.jpg" alt="Intricate storytelling artwork" loading="lazy">
+            <div class="card-actions"><button class="heart" data-id="intricate-story-art">♡</button><button class="add-cart" data-id="intricate-story-art">🛒</button></div>
+          </div>
+          <div class="card-body"><p>CREATIVE • TRADITIONAL</p><h3>Stories in Every Line</h3><div class="card-bottom"><span>A world of tiny stories drawn into one face.</span><b>₹1,800</b></div></div>
+        </article>
+
+        <article class="art-card" data-category="nature" data-search="Tiger Spirit animal nature painting">
+          <div class="art-image"><img src="assets/tiger-spirit.jpg" alt="Tiger Spirit artwork" loading="lazy">
+            <div class="card-actions"><button class="heart" data-id="tiger-spirit">♡</button><button class="add-cart" data-id="tiger-spirit">🛒</button></div>
+          </div>
+          <div class="card-body"><p>NATURE</p><h3>Tiger Spirit</h3><div class="card-bottom"><span>Bold colour, sharp eyes and wild energy.</span><b>₹1,900</b></div></div>
+        </article>
+
+        <article class="art-card" data-category="devotional portrait" data-search="Shiva Flame devotional portrait orange black">
+          <div class="art-image"><img src="assets/shiva-flame.jpg" alt="Shiva Flame painting" loading="lazy">
+            <div class="card-actions"><button class="heart" data-id="shiva-flame">♡</button><button class="add-cart" data-id="shiva-flame">🛒</button></div>
+          </div>
+          <div class="card-body"><p>DEVOTIONAL • PORTRAIT</p><h3>Shiva in Flame</h3><div class="card-bottom"><span>A powerful profile built from fire and shadow.</span><b>₹2,400</b></div></div>
+        </article>
+
+        <article class="art-card" data-category="devotional traditional" data-search="Venkateswara Lotus devotional traditional temple">
+          <div class="art-image"><img src="assets/venkateswara-lotus.jpg" alt="Venkateswara on lotus artwork" loading="lazy">
+            <div class="card-actions"><button class="heart" data-id="venkateswara-lotus">♡</button><button class="add-cart" data-id="venkateswara-lotus">🛒</button></div>
+          </div>
+          <div class="card-body"><p>DEVOTIONAL • TRADITIONAL</p><h3>Venkateswara on Lotus</h3><div class="card-bottom"><span>Delicate linework with a serene devotional feel.</span><b>₹2,100</b></div></div>
+        </article>
+
+        <article class="art-card" data-category="portrait devotional" data-search="Radha Krishna Divine Connection portrait love">
+          <div class="art-image"><img src="assets/radha-krishna.jpg" alt="Radha Krishna portrait" loading="lazy">
+            <div class="card-actions"><button class="heart" data-id="radha-krishna">♡</button><button class="add-cart" data-id="radha-krishna">🛒</button></div>
+          </div>
+          <div class="card-body"><p>PORTRAIT • DEVOTIONAL</p><h3>Divine Connection</h3><div class="card-bottom"><span>Colour and expression capturing love and connection.</span><b>₹1,800</b></div></div>
+        </article>
+
+        <article class="art-card" data-category="traditional devotional" data-search="Ganesha Celebration traditional devotional pink">
+          <div class="art-image"><img src="assets/ganesha-celebration.jpg" alt="Ganesha Celebration artwork" loading="lazy">
+            <div class="card-actions"><button class="heart" data-id="ganesha-celebration">♡</button><button class="add-cart" data-id="ganesha-celebration">🛒</button></div>
+          </div>
+          <div class="card-body"><p>TRADITIONAL • DEVOTIONAL</p><h3>Ganesha Celebration</h3><div class="card-bottom"><span>A festive hand-decorated Ganesha filled with detail.</span><b>₹2,000</b></div></div>
+        </article>
+
+        <article class="art-card" data-category="nature creative" data-search="Horse Portrait animal nature creative">
+          <div class="art-image"><img src="assets/horse-portrait.jpg" alt="Horse portrait artwork" loading="lazy">
+            <div class="card-actions"><button class="heart" data-id="horse-portrait">♡</button><button class="add-cart" data-id="horse-portrait">🛒</button></div>
+          </div>
+          <div class="card-body"><p>NATURE • CREATIVE</p><h3>Free Spirit</h3><div class="card-bottom"><span>Expressive brushwork bringing a horse to life.</span><b>₹1,600</b></div></div>
+        </article>
+
+        <article class="art-card" data-category="nature creative" data-search="Horse Tiger nature animal art">
+          <div class="art-image"><img src="assets/tiger-spirit.jpg" alt="Tiger Spirit artwork" loading="lazy">
+            <div class="card-actions"><button class="heart" data-id="tiger-spirit-2">♡</button><button class="add-cart" data-id="tiger-spirit-2">🛒</button></div>
+          </div>
+          <div class="card-body"><p>NATURE • CREATIVE</p><h3>Wild Gaze</h3><div class="card-bottom"><span>A second look at the strength of the wild.</span><b>₹1,700</b></div></div>
+        </article>
+
+        <article class="art-card" data-category="traditional creative" data-search="Ganesha Love embroidery textile traditional">
+          <div class="art-image"><img src="assets/ganesha-love-embroidery.jpg" alt="Ganesha and companion embroidery artwork" loading="lazy">
+            <div class="card-actions"><button class="heart" data-id="ganesha-love-embroidery">♡</button><button class="add-cart" data-id="ganesha-love-embroidery">🛒</button></div>
+          </div>
+          <div class="card-body"><p>TRADITIONAL • CREATIVE</p><h3>Ganesha in Thread</h3><div class="card-bottom"><span>Hand-painted textile art with a playful story.</span><b>₹1,500</b></div></div>
+        </article>
+      </div>
+      <p class="no-results" id="noResults">No artworks match your search.</p>
+    </section>
+
+    <section class="creator-banner" id="artists">
+      <div>
+        <p class="eyebrow">YOUR ART BELONGS HERE</p>
+        <h2>Don't have a public profile?<br><i>ArtSpace can still give you one.</i></h2>
+        <p>Some artists keep their work private because of family, personal or social circumstances. ArtSpace is designed to give those creators a respectful digital space to share their work and reach people who genuinely love art.</p>
+        <button class="primary-btn" id="submitBtn">Submit your artwork →</button>
+      </div>
+      <div class="creator-card">
+        <img src="assets/artist-at-work.jpg" alt="Artist creating an artwork">
+        <div><span>Behind every artwork</span><b>there is a person, a story and a reason to create.</b></div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-image"><img src="assets/ganesha-divine.jpg" alt="Featured Ganesha artwork"></div>
+      <div class="about-copy">
+        <p class="eyebrow">WHY ARTSPACE?</p>
+        <h2>A gallery that feels <i>human.</i></h2>
+        <p>ArtSpace is more than an online shop. It is a discovery space for artists who want their work to be noticed without needing a huge social-media following.</p>
+        <div class="feature-list">
+          <div><span>✦</span><b>Discover freely</b><small>Search by style, mood and category.</small></div>
+          <div><span>♡</span><b>Save what moves you</b><small>Keep favourite artworks in your personal collection.</small></div>
+          <div><span>＋</span><b>Share your own art</b><small>Upload your work and introduce your story.</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="public-profile">
+      <div>
+        <p class="eyebrow">MY PUBLIC ART ACCOUNT</p>
+        <h2>See more from <i>Pencil Perceptions.</i></h2>
+        <p>Follow the public art account for more artwork, updates and behind-the-scenes creations.</p>
+      </div>
+      <a class="instagram-btn" href="https://www.instagram.com/pencilperceptions.art/" target="_blank" rel="noopener noreferrer">Open public Instagram ↗</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand"><span>Art</span><b>Space</b><p>Art speaks through colour.</p></div>
+    <div class="footer-links">
+      <a href="#home">Home</a><a href="#gallery">Gallery</a><a href="#artists">Artists</a><a href="#about">About</a>
+      <a href="https://www.instagram.com/pencilperceptions.art/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+    </div>
+    <div class="copyright">© 2026 ArtSpace • Built for artists</div>
+  </footer>
+
+  <!-- Login -->
+  <div class="modal" id="loginModal">
+    <div class="modal-box small">
+      <button class="close" data-close>×</button>
+      <p class="eyebrow">WELCOME BACK</p><h2>Login to ArtSpace</h2>
+      <p class="muted">Demo login for the project UI.</p>
+      <form id="loginForm">
+        <input required type="email" placeholder="Email address">
+        <input required type="password" placeholder="Password">
+        <button class="primary-btn full">Login</button>
+      </form>
+      <p class="modal-switch">New artist? <button id="openSubmitFromLogin">Create an artist profile</button></p>
+    </div>
+  </div>
+
+  <!-- Saved -->
+  <div class="modal" id="savedModal">
+    <div class="modal-box">
+      <button class="close" data-close>×</button>
+      <p class="eyebrow">YOUR COLLECTION</p><h2>Saved artworks</h2>
+      <div id="savedList" class="simple-list"></div>
+    </div>
+  </div>
+
+  <!-- Cart -->
+  <div class="modal" id="cartModal">
+    <div class="modal-box cart-box">
+      <button class="close" data-close>×</button>
+      <p class="eyebrow">YOUR STORE</p><h2>Shopping cart</h2>
+      <div id="cartList" class="cart-list"></div>
+      <div class="cart-summary" id="cartSummary"></div>
+      <button class="primary-btn full" id="checkoutBtn">Continue to checkout →</button>
+    </div>
+  </div>
+
+  <!-- Checkout -->
+  <div class="modal" id="checkoutModal">
+    <div class="modal-box">
+      <button class="close" data-close>×</button>
+      <p class="eyebrow">SECURE CHECKOUT</p><h2>Complete your order</h2>
+      <div class="checkout-grid">
+        <form id="checkoutForm">
+          <label>Full name<input required id="buyerName" placeholder="Your name"></label>
+          <label>Phone number<input required id="buyerPhone" placeholder="10-digit mobile number"></label>
+          <label>Delivery address<textarea required id="buyerAddress" rows="3" placeholder="House / street / city / PIN code"></textarea></label>
+          <label>Payment method
+            <select id="paymentMethod">
+              <option>UPI — Google Pay</option><option>UPI — PhonePe</option><option>Cash on Delivery</option>
+            </select>
+          </label>
+          <button class="primary-btn full">Place demo order</button>
+        </form>
+        <div class="delivery-card">
+          <span>DELIVERY</span><strong id="deliveryDate"></strong>
+          <p>Shipping is calculated as a demo ₹80 for this project.</p>
+          <small>Payments are UI-only in this front-end version. Connect a real payment gateway before production.</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Artist submission -->
+  <div class="modal" id="submitModal">
+    <div class="modal-box">
+      <button class="close" data-close>×</button>
+      <p class="eyebrow">FOR EVERY CREATOR</p><h2>Share your artwork</h2>
+      <p class="muted">This demo lets artists preview an upload locally. A backend is needed to publish it permanently for everyone.</p>
+      <form id="submitForm" class="submit-grid">
+        <div>
+          <label>Artist name<input required id="artistName" placeholder="How should we credit you?"></label>
+          <label>Artwork title<input required id="artTitle" placeholder="Give your artwork a name"></label>
+          <label>Category<select id="artCategory"><option>Creative</option><option>Devotional</option><option>Portrait</option><option>Nature</option><option>Traditional</option></select></label>
+          <label>Short story<textarea id="artStory" rows="4" placeholder="What should people understand about this artwork?"></textarea></label>
+        </div>
+        <div class="upload-zone">
+          <input required type="file" id="artFile" accept="image/*">
+          <div id="uploadPreview">＋<b>Choose artwork image</b><small>JPG, PNG or WEBP</small></div>
+        </div>
+        <button class="primary-btn full">Add artwork to this demo gallery</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
